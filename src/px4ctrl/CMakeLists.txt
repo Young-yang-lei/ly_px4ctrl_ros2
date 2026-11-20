@@ -62,6 +62,7 @@ install(FILES README.md
 
 install(PROGRAMS
   thrust_calibrate_scripts/thrust_calibrate.py
+  set_mavros_message_rates.py
   DESTINATION lib/${PROJECT_NAME}
 )
 

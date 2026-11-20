@@ -24,7 +24,7 @@ The controller subscribes to:
 
 - `/mavros/state`
 - `/mavros/extended_state`
-- `odom` (remapped by the launch file)
+- `odom` (defaults to `/Odometry`, FAST-LIO output; override with `odom_topic:=...`)
 - `cmd` (remapped by the launch file)
 - `/mavros/imu/data`
 - `/mavros/rc/in`
@@ -33,3 +33,16 @@ The controller subscribes to:
 
 It publishes attitude commands to `/mavros/setpoint_raw/attitude`, trajectory
 start triggers to `/traj_start_trigger`, and debug messages to `/debugPx4ctrl`.
+
+MAVROS message rates are configured on the FCU through `MAV_CMD_SET_MESSAGE_INTERVAL`.
+After MAVROS is running, request 200 Hz IMU-related messages with:
+
+```bash
+ros2 run px4ctrl set_mavros_message_rates.py
+```
+
+This configures `ATTITUDE`, `ATTITUDE_QUATERNION`, and `HIGHRES_IMU`, which feed
+`/mavros/imu/data`. Use `--odometry-rate 200` only for FCU-generated
+`/mavros/odometry/in`. `/mavros/odometry/out` is a ROS-to-FCU subscriber; its
+rate is limited by the upstream odometry publisher (for example FAST-LIO's
+laser scan rate), so MAVROS cannot increase it to 200 Hz.
