@@ -71,7 +71,16 @@ public:
   Eigen::Vector3d v;               // 速度
   Eigen::Quaterniond q;            // 姿态四元数
   Eigen::Vector3d w;               // 角速度
-
+  
+  /*Eigen::Vector3d v_fb {Eigen::Vector3d::Zero()};       // 位置微分得到的速度反馈
+  bool feed_init {false};                               // feed首次调用标志 */
+  /*改成*/
+  Eigen::Vector3d v_fb {Eigen::Vector3d::Zero()};
+  Eigen::Vector3d last_odom_p {Eigen::Vector3d::Zero()};
+  rclcpp::Time    last_odom_t;
+  bool            odom_fb_init {false};
+  double          dt_fb_dbg {0.0}; 
+  
   nav_msgs::msg::Odometry msg;     // 里程计原始消息
   rclcpp::Time rcv_stamp;          // 接收时间戳
   bool recv_new_msg;               // 是否接收到新消息

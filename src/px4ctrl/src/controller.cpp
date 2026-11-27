@@ -2,7 +2,7 @@
 
 using namespace std;
 
-// 从四元数计算偏航角
+/*// 从四元数计算偏航角
 double LinearControl::fromQuaternion2yaw(Eigen::Quaterniond q)
 {
   // 使用arctan2计算偏航角，范围[-pi,pi]
@@ -10,7 +10,7 @@ double LinearControl::fromQuaternion2yaw(Eigen::Quaterniond q)
     2 * (q.x() * q.y() + q.w() * q.z()),
     q.w() * q.w() + q.x() * q.x() - q.y() * q.y() - q.z() * q.z());
   return yaw;
-}
+}*/
 
 // 构造函数
 LinearControl::LinearControl(Parameter_t & param, const std::shared_ptr<rclcpp::Node> & node)
@@ -41,7 +41,8 @@ LinearControl::calculateControl(
   Kp << param_.gain.Kp0, param_.gain.Kp1, param_.gain.Kp2;
   Kv << param_.gain.Kv0, param_.gain.Kv1, param_.gain.Kv2;
   // 计算期望加速度：前馈项 + 速度反馈 + 位置反馈
-  des_acc = des.a + Kv.asDiagonal() * (des.v - odom.v) + Kp.asDiagonal() * (des.p - odom.p);
+  //des_acc = des.a + Kv.asDiagonal() * (des.v - odom.v) + Kp.asDiagonal() * (des.p - odom.p);
+  des_acc = des.a + Kv.asDiagonal() * (des.v - odom.v_fb) + Kp.asDiagonal() * (des.p - odom.p);
   des_acc += Eigen::Vector3d(0, 0, param_.gra);  // 补偿重力
 
   // 计算期望推力
@@ -49,9 +50,9 @@ LinearControl::calculateControl(
 
   // 计算期望姿态
   double roll, pitch;
-  double yaw_odom = fromQuaternion2yaw(odom.q);
-  double sin = std::sin(yaw_odom);
-  double cos = std::cos(yaw_odom);
+  //double yaw_odom = fromQuaternion2yaw(odom.q);
+  double sin = std::sin(des.yaw);
+  double cos = std::cos(des.yaw);
   // 根据期望加速度计算期望姿态角
   roll = (des_acc(0) * sin - des_acc(1) * cos ) / param_.gra;
   pitch = (des_acc(0) * cos + des_acc(1) * sin ) / param_.gra;
@@ -79,7 +80,11 @@ LinearControl::calculateControl(
   debug_msg_.des_q_w = u.q.w();
 
   debug_msg_.des_thr = u.thrust;
+  debug_msg_.hover_percentage = odom.dt_fb_dbg;
 
+  debug_msg_.fb_a_x = odom.v_fb(0);   // controller.cpp，debug 段
+  debug_msg_.fb_a_y = odom.v_fb(1);
+  debug_msg_.fb_a_z = odom.v_fb(2);
   // 存储推力数据用于推力-加速度映射估计
   timed_thrust_.push(std::pair<rclcpp::Time, double>(node_->now(), u.thrust));
   while (timed_thrust_.size() > 100) {

@@ -92,7 +92,7 @@ private:
   // 计算期望的总推力信号
   double computeDesiredCollectiveThrustSignal(const Eigen::Vector3d & des_acc);
   // 从四元数计算偏航角
-  double fromQuaternion2yaw(Eigen::Quaterniond q);
+  //double fromQuaternion2yaw(Eigen::Quaterniond q);
 };
 
 #endif

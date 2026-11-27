@@ -1,0 +1,479 @@
+cdlab@cdlab-spacemitk3com260ifx:~$ ros2 launch px4ctrl run_ctrl_launch.py
+[INFO] [launch]: All log files can be found below /home/cdlab/.ros/log/2026-09-24-18-06-22-061958-cdlab-spacemitk3com260ifx-14218
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [px4ctrl_node-1]: process started with pid [14231]
+[px4ctrl_node-1] [INFO] [1790244383.351058272] [px4ctrl]: [px4ctrl] NONE --> MANUAL_CTRL(L1)
+[px4ctrl_node-1] [INFO] [1790244383.402735606] [px4ctrl]: [PX4CTRL] Waiting for RC
+[px4ctrl_node-1] [INFO] [1790244383.403377081] [px4ctrl]: [PX4CTRL] RC received.
+[px4ctrl_node-1] [WARN] [1790244386.415983605] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [WARN] [1790244386.416116075] [px4ctrl]: IMU frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [WARN] [1790244387.505883339] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [INFO] [1790244388.425814059] [px4ctrl]: 
+[px4ctrl_node-1] =================== PX4 状态信息 ===================
+[px4ctrl_node-1] 连接状态: 已连接
+[px4ctrl_node-1] 解锁状态: 未解锁
+[px4ctrl_node-1] 引导模式: 已启用
+[px4ctrl_node-1] 手动输入: 无
+[px4ctrl_node-1] 飞行模式: AUTO.LOITER
+[px4ctrl_node-1] 系统状态: 未初始化
+[px4ctrl_node-1] 当前模式: MANUAL_CTRL
+[px4ctrl_node-1] ================================================
+[px4ctrl_node-1] [WARN] [1790244388.505908381] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [WARN] [1790244389.605950726] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [INFO] [1790244390.425912681] [px4ctrl]: 
+[px4ctrl_node-1] =================== PX4 状态信息 ===================
+[px4ctrl_node-1] 连接状态: 已连接
+[px4ctrl_node-1] 解锁状态: 未解锁
+[px4ctrl_node-1] 引导模式: 已启用
+[px4ctrl_node-1] 手动输入: 无
+[px4ctrl_node-1] 飞行模式: AUTO.LOITER
+[px4ctrl_node-1] 系统状态: 未初始化
+[px4ctrl_node-1] 当前模式: MANUAL_CTRL
+[px4ctrl_node-1] ================================================
+[px4ctrl_node-1] [WARN] [1790244390.606232940] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [WARN] [1790244391.705982743] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [INFO] [1790244392.425969136] [px4ctrl]: 
+[px4ctrl_node-1] =================== PX4 状态信息 ===================
+[px4ctrl_node-1] 连接状态: 已连接
+[px4ctrl_node-1] 解锁状态: 未解锁
+[px4ctrl_node-1] 引导模式: 已启用
+[px4ctrl_node-1] 手动输入: 无                                                                                       
+[px4ctrl_node-1] 飞行模式: AUTO.LOITER                                                                              
+[px4ctrl_node-1] 系统状态: 未初始化
+[px4ctrl_node-1] 当前模式: MANUAL_CTRL
+[px4ctrl_node-1] ================================================
+[px4ctrl_node-1] [WARN] [1790244392.715887226] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [WARN] [1790244393.805966597] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [INFO] [1790244394.199860972] [px4ctrl]: [px4ctrl] MANUAL_CTRL(L1) --> AUTO_TAKEOFF
+[px4ctrl_node-1] [INFO] [1790244394.435873485] [px4ctrl]: 
+[px4ctrl_node-1] =================== PX4 状态信息 ===================
+[px4ctrl_node-1] 连接状态: 已连接
+[px4ctrl_node-1] 解锁状态: 未解锁
+[px4ctrl_node-1] 引导模式: 未启用
+[px4ctrl_node-1] 手动输入: 无
+[px4ctrl_node-1] 飞行模式: OFFBOARD
+[px4ctrl_node-1] 系统状态: 待命状态
+[px4ctrl_node-1] 当前模式: AUTO_TAKEOFF
+[px4ctrl_node-1] ================================================
+[px4ctrl_node-1] [WARN] [1790244394.905929875] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [WARN] [1790244396.015847442] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [INFO] [1790244396.445888597] [px4ctrl]: 
+[px4ctrl_node-1] =================== PX4 状态信息 ===================
+[px4ctrl_node-1] 连接状态: 已连接
+[px4ctrl_node-1] 解锁状态: 已解锁
+[px4ctrl_node-1] 引导模式: 未启用
+[px4ctrl_node-1] 手动输入: 无
+[px4ctrl_node-1] 飞行模式: OFFBOARD
+[px4ctrl_node-1] 系统状态: 正常运行
+[px4ctrl_node-1] 当前模式: AUTO_TAKEOFF
+[px4ctrl_node-1] ================================================
+[px4ctrl_node-1] [WARN] [1790244397.095878194] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [WARN] [1790244398.105880163] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [INFO] [1790244398.445899973] [px4ctrl]: 
+[px4ctrl_node-1] =================== PX4 状态信息 ===================
+[px4ctrl_node-1] 连接状态: 已连接
+[px4ctrl_node-1] 解锁状态: 已解锁
+[px4ctrl_node-1] 引导模式: 未启用
+[px4ctrl_node-1] 手动输入: 无
+[px4ctrl_node-1] 飞行模式: OFFBOARD
+[px4ctrl_node-1] 系统状态: 正常运行
+[px4ctrl_node-1] 当前模式: AUTO_TAKEOFF
+[px4ctrl_node-1] ================================================
+[px4ctrl_node-1] [WARN] [1790244399.205945794] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [WARN] [1790244400.305836880] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [INFO] [1790244400.455865793] [px4ctrl]: 
+[px4ctrl_node-1] =================== PX4 状态信息 ===================
+[px4ctrl_node-1] 连接状态: 已连接
+[px4ctrl_node-1] 解锁状态: 已解锁
+[px4ctrl_node-1] 引导模式: 未启用
+[px4ctrl_node-1] 手动输入: 无
+[px4ctrl_node-1] 飞行模式: OFFBOARD
+[px4ctrl_node-1] 系统状态: 正常运行
+[px4ctrl_node-1] 当前模式: AUTO_TAKEOFF
+[px4ctrl_node-1] ================================================
+[px4ctrl_node-1] [WARN] [1790244401.305951780] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [WARN] [1790244402.405950234] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [INFO] [1790244402.465967501] [px4ctrl]: 
+[px4ctrl_node-1] =================== PX4 状态信息 ===================
+[px4ctrl_node-1] 连接状态: 已连接
+[px4ctrl_node-1] 解锁状态: 已解锁
+[px4ctrl_node-1] 引导模式: 未启用
+[px4ctrl_node-1] 手动输入: 无
+[px4ctrl_node-1] 飞行模式: OFFBOARD
+[px4ctrl_node-1] 系统状态: 正常运行
+[px4ctrl_node-1] 当前模式: AUTO_TAKEOFF
+[px4ctrl_node-1] ================================================
+[px4ctrl_node-1] [WARN] [1790244403.525868004] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [INFO] [1790244404.475957699] [px4ctrl]: 
+[px4ctrl_node-1] =================== PX4 状态信息 ===================
+[px4ctrl_node-1] 连接状态: 已连接
+[px4ctrl_node-1] 解锁状态: 已解锁
+[px4ctrl_node-1] 引导模式: 未启用
+[px4ctrl_node-1] 手动输入: 无
+[px4ctrl_node-1] 飞行模式: OFFBOARD
+[px4ctrl_node-1] 系统状态: 正常运行
+[px4ctrl_node-1] 当前模式: AUTO_TAKEOFF
+[px4ctrl_node-1] ================================================
+[px4ctrl_node-1] [WARN] [1790244404.605981932] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [WARN] [1790244405.616049278] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [INFO] [1790244406.485920645] [px4ctrl]: 
+[px4ctrl_node-1] =================== PX4 状态信息 ===================
+[px4ctrl_node-1] 连接状态: 已连接
+[px4ctrl_node-1] 解锁状态: 已解锁
+[px4ctrl_node-1] 引导模式: 未启用
+[px4ctrl_node-1] 手动输入: 无
+[px4ctrl_node-1] 飞行模式: OFFBOARD
+[px4ctrl_node-1] 系统状态: 正常运行
+[px4ctrl_node-1] 当前模式: AUTO_TAKEOFF
+[px4ctrl_node-1] ================================================
+[px4ctrl_node-1] [WARN] [1790244406.705938239] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [WARN] [1790244407.805911167] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [INFO] [1790244408.495865713] [px4ctrl]: 
+[px4ctrl_node-1] =================== PX4 状态信息 ===================
+[px4ctrl_node-1] 连接状态: 已连接
+[px4ctrl_node-1] 解锁状态: 已解锁
+[px4ctrl_node-1] 引导模式: 未启用
+[px4ctrl_node-1] 手动输入: 无
+[px4ctrl_node-1] 飞行模式: OFFBOARD
+[px4ctrl_node-1] 系统状态: 正常运行
+[px4ctrl_node-1] 当前模式: AUTO_TAKEOFF
+[px4ctrl_node-1] ================================================
+[px4ctrl_node-1] [WARN] [1790244408.815895872] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [WARN] [1790244409.905890211] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [INFO] [1790244410.495918174] [px4ctrl]: 
+[px4ctrl_node-1] =================== PX4 状态信息 ===================
+[px4ctrl_node-1] 连接状态: 已连接
+[px4ctrl_node-1] 解锁状态: 已解锁
+[px4ctrl_node-1] 引导模式: 未启用
+[px4ctrl_node-1] 手动输入: 无
+[px4ctrl_node-1] 飞行模式: OFFBOARD
+[px4ctrl_node-1] 系统状态: 正常运行
+[px4ctrl_node-1] 当前模式: AUTO_TAKEOFF
+[px4ctrl_node-1] ================================================
+[px4ctrl_node-1] [WARN] [1790244410.905933702] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [WARN] [1790244412.005939345] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [INFO] [1790244412.505977748] [px4ctrl]: 
+[px4ctrl_node-1] =================== PX4 状态信息 ===================
+[px4ctrl_node-1] 连接状态: 已连接
+[px4ctrl_node-1] 解锁状态: 已解锁
+[px4ctrl_node-1] 引导模式: 未启用
+[px4ctrl_node-1] 手动输入: 无
+[px4ctrl_node-1] 飞行模式: OFFBOARD
+[px4ctrl_node-1] 系统状态: 正常运行
+[px4ctrl_node-1] 当前模式: AUTO_TAKEOFF
+[px4ctrl_node-1] ================================================
+[px4ctrl_node-1] [INFO] [1790244412.806013608] [px4ctrl]: [px4ctrl] AUTO_TAKEOFF --> AUTO_HOVER(L2)
+[px4ctrl_node-1] [WARN] [1790244413.115850607] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [WARN] [1790244414.205985921] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [INFO] [1790244414.515850427] [px4ctrl]: 
+[px4ctrl_node-1] =================== PX4 状态信息 ===================
+[px4ctrl_node-1] 连接状态: 已连接
+[px4ctrl_node-1] 解锁状态: 已解锁
+[px4ctrl_node-1] 引导模式: 未启用
+[px4ctrl_node-1] 手动输入: 无
+[px4ctrl_node-1] 飞行模式: OFFBOARD
+[px4ctrl_node-1] 系统状态: 正常运行
+[px4ctrl_node-1] 当前模式: AUTO_HOVER
+[px4ctrl_node-1] ================================================
+[px4ctrl_node-1] [INFO] [1790244414.815987385] [px4ctrl]: [px4ctrl] TRIGGER sent, allow user command.
+[px4ctrl_node-1] [WARN] [1790244415.305909842] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [WARN] [1790244416.405895863] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [INFO] [1790244416.525763482] [px4ctrl]: 
+[px4ctrl_node-1] =================== PX4 状态信息 ===================
+[px4ctrl_node-1] 连接状态: 已连接
+[px4ctrl_node-1] 解锁状态: 已解锁
+[px4ctrl_node-1] 引导模式: 未启用
+[px4ctrl_node-1] 手动输入: 无
+[px4ctrl_node-1] 飞行模式: OFFBOARD
+[px4ctrl_node-1] 系统状态: 正常运行
+[px4ctrl_node-1] 当前模式: AUTO_HOVER
+[px4ctrl_node-1] ================================================
+[px4ctrl_node-1] [WARN] [1790244417.415866358] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [WARN] [1790244418.505876163] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [INFO] [1790244418.526016198] [px4ctrl]: 
+[px4ctrl_node-1] =================== PX4 状态信息 ===================
+[px4ctrl_node-1] 连接状态: 已连接
+[px4ctrl_node-1] 解锁状态: 已解锁
+[px4ctrl_node-1] 引导模式: 未启用
+[px4ctrl_node-1] 手动输入: 无
+[px4ctrl_node-1] 飞行模式: OFFBOARD
+[px4ctrl_node-1] 系统状态: 正常运行
+[px4ctrl_node-1] 当前模式: AUTO_HOVER
+[px4ctrl_node-1] ================================================
+[px4ctrl_node-1] [WARN] [1790244419.505904901] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [WARN] [1790244420.515865882] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [INFO] [1790244420.535990249] [px4ctrl]: 
+[px4ctrl_node-1] =================== PX4 状态信息 ===================
+[px4ctrl_node-1] 连接状态: 已连接
+[px4ctrl_node-1] 解锁状态: 已解锁
+[px4ctrl_node-1] 引导模式: 未启用
+[px4ctrl_node-1] 手动输入: 无
+[px4ctrl_node-1] 飞行模式: OFFBOARD
+[px4ctrl_node-1] 系统状态: 正常运行
+[px4ctrl_node-1] 当前模式: AUTO_HOVER
+[px4ctrl_node-1] ================================================
+[px4ctrl_node-1] [WARN] [1790244421.515885428] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [INFO] [1790244422.545857910] [px4ctrl]: 
+[px4ctrl_node-1] =================== PX4 状态信息 ===================
+[px4ctrl_node-1] 连接状态: 已连接
+[px4ctrl_node-1] 解锁状态: 已解锁
+[px4ctrl_node-1] 引导模式: 未启用
+[px4ctrl_node-1] 手动输入: 无
+[px4ctrl_node-1] 飞行模式: OFFBOARD
+[px4ctrl_node-1] 系统状态: 正常运行
+[px4ctrl_node-1] 当前模式: AUTO_HOVER
+[px4ctrl_node-1] ================================================
+[px4ctrl_node-1] [WARN] [1790244422.616018359] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [WARN] [1790244423.715868857] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [INFO] [1790244424.545863754] [px4ctrl]: 
+[px4ctrl_node-1] =================== PX4 状态信息 ===================
+[px4ctrl_node-1] 连接状态: 已连接
+[px4ctrl_node-1] 解锁状态: 已解锁
+[px4ctrl_node-1] 引导模式: 未启用
+[px4ctrl_node-1] 手动输入: 无
+[px4ctrl_node-1] 飞行模式: OFFBOARD
+[px4ctrl_node-1] 系统状态: 正常运行
+[px4ctrl_node-1] 当前模式: AUTO_HOVER
+[px4ctrl_node-1] ================================================
+[px4ctrl_node-1] [WARN] [1790244424.815911925] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [WARN] [1790244425.915916709] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [INFO] [1790244426.555825661] [px4ctrl]: 
+[px4ctrl_node-1] =================== PX4 状态信息 ===================
+[px4ctrl_node-1] 连接状态: 已连接
+[px4ctrl_node-1] 解锁状态: 已解锁
+[px4ctrl_node-1] 引导模式: 未启用
+[px4ctrl_node-1] 手动输入: 无
+[px4ctrl_node-1] 飞行模式: OFFBOARD
+[px4ctrl_node-1] 系统状态: 正常运行
+[px4ctrl_node-1] 当前模式: AUTO_HOVER
+[px4ctrl_node-1] ================================================
+[px4ctrl_node-1] [WARN] [1790244427.015886291] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [WARN] [1790244428.015904270] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [INFO] [1790244428.555901872] [px4ctrl]: 
+[px4ctrl_node-1] =================== PX4 状态信息 ===================
+[px4ctrl_node-1] 连接状态: 已连接
+[px4ctrl_node-1] 解锁状态: 已解锁
+[px4ctrl_node-1] 引导模式: 未启用
+[px4ctrl_node-1] 手动输入: 无
+[px4ctrl_node-1] 飞行模式: OFFBOARD
+[px4ctrl_node-1] 系统状态: 正常运行
+[px4ctrl_node-1] 当前模式: AUTO_HOVER
+[px4ctrl_node-1] ================================================
+[px4ctrl_node-1] [WARN] [1790244429.115911084] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [WARN] [1790244430.215878405] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [INFO] [1790244430.565870474] [px4ctrl]: 
+[px4ctrl_node-1] =================== PX4 状态信息 ===================
+[px4ctrl_node-1] 连接状态: 已连接
+[px4ctrl_node-1] 解锁状态: 已解锁
+[px4ctrl_node-1] 引导模式: 未启用
+[px4ctrl_node-1] 手动输入: 无
+[px4ctrl_node-1] 飞行模式: OFFBOARD
+[px4ctrl_node-1] 系统状态: 正常运行
+[px4ctrl_node-1] 当前模式: AUTO_HOVER
+[px4ctrl_node-1] ================================================
+[px4ctrl_node-1] [WARN] [1790244431.215899745] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [WARN] [1790244432.315896921] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [INFO] [1790244432.565963004] [px4ctrl]: 
+[px4ctrl_node-1] =================== PX4 状态信息 ===================
+[px4ctrl_node-1] 连接状态: 已连接
+[px4ctrl_node-1] 解锁状态: 已解锁
+[px4ctrl_node-1] 引导模式: 未启用
+[px4ctrl_node-1] 手动输入: 无
+[px4ctrl_node-1] 飞行模式: OFFBOARD
+[px4ctrl_node-1] 系统状态: 正常运行
+[px4ctrl_node-1] 当前模式: AUTO_HOVER
+[px4ctrl_node-1] ================================================
+[px4ctrl_node-1] [WARN] [1790244433.415931610] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [INFO] [1790244434.076042269] [px4ctrl]: [px4ctrl] AUTO_HOVER(L2) --> AUTO_LAND
+[px4ctrl_node-1] [WARN] [1790244434.515919555] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [INFO] [1790244434.575890919] [px4ctrl]: 
+[px4ctrl_node-1] =================== PX4 状态信息 ===================
+[px4ctrl_node-1] 连接状态: 已连接
+[px4ctrl_node-1] 解锁状态: 已解锁
+[px4ctrl_node-1] 引导模式: 未启用
+[px4ctrl_node-1] 手动输入: 无
+[px4ctrl_node-1] 飞行模式: OFFBOARD
+[px4ctrl_node-1] 系统状态: 正常运行
+[px4ctrl_node-1] 当前模式: AUTO_LAND
+[px4ctrl_node-1] ================================================
+[px4ctrl_node-1] [WARN] [1790244435.615838295] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [INFO] [1790244436.575990848] [px4ctrl]: 
+[px4ctrl_node-1] =================== PX4 状态信息 ===================
+[px4ctrl_node-1] 连接状态: 已连接
+[px4ctrl_node-1] 解锁状态: 已解锁
+[px4ctrl_node-1] 引导模式: 未启用
+[px4ctrl_node-1] 手动输入: 无
+[px4ctrl_node-1] 飞行模式: OFFBOARD
+[px4ctrl_node-1] 系统状态: 正常运行
+[px4ctrl_node-1] 当前模式: AUTO_LAND
+[px4ctrl_node-1] ================================================
+[px4ctrl_node-1] [WARN] [1790244436.705779139] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [WARN] [1790244437.795845378] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [INFO] [1790244438.585883241] [px4ctrl]: 
+[px4ctrl_node-1] =================== PX4 状态信息 ===================
+[px4ctrl_node-1] 连接状态: 已连接
+[px4ctrl_node-1] 解锁状态: 已解锁
+[px4ctrl_node-1] 引导模式: 未启用
+[px4ctrl_node-1] 手动输入: 无
+[px4ctrl_node-1] 飞行模式: OFFBOARD
+[px4ctrl_node-1] 系统状态: 正常运行
+[px4ctrl_node-1] 当前模式: AUTO_LAND
+[px4ctrl_node-1] ================================================
+[px4ctrl_node-1] [WARN] [1790244438.795884822] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [WARN] [1790244439.885877447] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [INFO] [1790244440.596042940] [px4ctrl]: 
+[px4ctrl_node-1] =================== PX4 状态信息 ===================
+[px4ctrl_node-1] 连接状态: 已连接
+[px4ctrl_node-1] 解锁状态: 已解锁
+[px4ctrl_node-1] 引导模式: 未启用
+[px4ctrl_node-1] 手动输入: 无
+[px4ctrl_node-1] 飞行模式: OFFBOARD
+[px4ctrl_node-1] 系统状态: 正常运行
+[px4ctrl_node-1] 当前模式: AUTO_LAND
+[px4ctrl_node-1] ================================================
+[px4ctrl_node-1] [WARN] [1790244440.895917316] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [WARN] [1790244441.985881831] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [INFO] [1790244442.605954397] [px4ctrl]: 
+[px4ctrl_node-1] =================== PX4 状态信息 ===================
+[px4ctrl_node-1] 连接状态: 已连接
+[px4ctrl_node-1] 解锁状态: 已解锁
+[px4ctrl_node-1] 引导模式: 未启用
+[px4ctrl_node-1] 手动输入: 无
+[px4ctrl_node-1] 飞行模式: OFFBOARD
+[px4ctrl_node-1] 系统状态: 正常运行
+[px4ctrl_node-1] 当前模式: AUTO_LAND
+[px4ctrl_node-1] ================================================
+[px4ctrl_node-1] [WARN] [1790244442.995865544] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [WARN] [1790244444.095944705] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [INFO] [1790244444.615834715] [px4ctrl]: 
+[px4ctrl_node-1] =================== PX4 状态信息 ===================
+[px4ctrl_node-1] 连接状态: 已连接
+[px4ctrl_node-1] 解锁状态: 已解锁
+[px4ctrl_node-1] 引导模式: 未启用
+[px4ctrl_node-1] 手动输入: 无
+[px4ctrl_node-1] 飞行模式: OFFBOARD
+[px4ctrl_node-1] 系统状态: 正常运行
+[px4ctrl_node-1] 当前模式: AUTO_LAND
+[px4ctrl_node-1] ================================================
+[px4ctrl_node-1] [WARN] [1790244445.195884738] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [WARN] [1790244446.285929838] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [INFO] [1790244446.615900630] [px4ctrl]: 
+[px4ctrl_node-1] =================== PX4 状态信息 ===================
+[px4ctrl_node-1] 连接状态: 已连接
+[px4ctrl_node-1] 解锁状态: 已解锁
+[px4ctrl_node-1] 引导模式: 未启用
+[px4ctrl_node-1] 手动输入: 无
+[px4ctrl_node-1] 飞行模式: OFFBOARD
+[px4ctrl_node-1] 系统状态: 正常运行
+[px4ctrl_node-1] 当前模式: AUTO_LAND
+[px4ctrl_node-1] ================================================
+[px4ctrl_node-1] [WARN] [1790244447.385894056] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [WARN] [1790244448.385901320] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [INFO] [1790244448.615917611] [px4ctrl]: 
+[px4ctrl_node-1] =================== PX4 状态信息 ===================
+[px4ctrl_node-1] 连接状态: 已连接
+[px4ctrl_node-1] 解锁状态: 已解锁
+[px4ctrl_node-1] 引导模式: 未启用
+[px4ctrl_node-1] 手动输入: 无
+[px4ctrl_node-1] 飞行模式: OFFBOARD
+[px4ctrl_node-1] 系统状态: 正常运行
+[px4ctrl_node-1] 当前模式: AUTO_LAND
+[px4ctrl_node-1] ================================================
+[px4ctrl_node-1] [WARN] [1790244449.405921952] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [WARN] [1790244450.495891078] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [INFO] [1790244450.625838980] [px4ctrl]: 
+[px4ctrl_node-1] =================== PX4 状态信息 ===================
+[px4ctrl_node-1] 连接状态: 已连接
+[px4ctrl_node-1] 解锁状态: 已解锁
+[px4ctrl_node-1] 引导模式: 未启用
+[px4ctrl_node-1] 手动输入: 无
+[px4ctrl_node-1] 飞行模式: OFFBOARD
+[px4ctrl_node-1] 系统状态: 正常运行
+[px4ctrl_node-1] 当前模式: AUTO_LAND
+[px4ctrl_node-1] ================================================
+[px4ctrl_node-1] [WARN] [1790244451.495931034] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [WARN] [1790244452.505795056] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [INFO] [1790244452.625936776] [px4ctrl]: 
+[px4ctrl_node-1] =================== PX4 状态信息 ===================
+[px4ctrl_node-1] 连接状态: 已连接
+[px4ctrl_node-1] 解锁状态: 已解锁
+[px4ctrl_node-1] 引导模式: 未启用
+[px4ctrl_node-1] 手动输入: 无
+[px4ctrl_node-1] 飞行模式: OFFBOARD
+[px4ctrl_node-1] 系统状态: 正常运行
+[px4ctrl_node-1] 当前模式: AUTO_LAND
+[px4ctrl_node-1] ================================================
+[px4ctrl_node-1] [WARN] [1790244453.605850707] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [INFO] [1790244454.635886496] [px4ctrl]: 
+[px4ctrl_node-1] =================== PX4 状态信息 ===================
+[px4ctrl_node-1] 连接状态: 已连接
+[px4ctrl_node-1] 解锁状态: 已解锁
+[px4ctrl_node-1] 引导模式: 未启用
+[px4ctrl_node-1] 手动输入: 无
+[px4ctrl_node-1] 飞行模式: OFFBOARD
+[px4ctrl_node-1] 系统状态: 正常运行
+[px4ctrl_node-1] 当前模式: AUTO_LAND
+[px4ctrl_node-1] ================================================
+[px4ctrl_node-1] [WARN] [1790244454.705889782] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [WARN] [1790244455.805919489] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [INFO] [1790244456.645849537] [px4ctrl]: 
+[px4ctrl_node-1] =================== PX4 状态信息 ===================
+[px4ctrl_node-1] 连接状态: 已连接
+[px4ctrl_node-1] 解锁状态: 已解锁
+[px4ctrl_node-1] 引导模式: 未启用
+[px4ctrl_node-1] 手动输入: 无
+[px4ctrl_node-1] 飞行模式: OFFBOARD
+[px4ctrl_node-1] 系统状态: 正常运行
+[px4ctrl_node-1] 当前模式: AUTO_LAND
+[px4ctrl_node-1] ================================================
+[px4ctrl_node-1] [WARN] [1790244456.905884281] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [INFO] [1790244457.825869788] [px4ctrl]: [px4ctrl] Wait for abount 10s to let the drone arm.
+[px4ctrl_node-1] [WARN] [1790244458.005959175] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [INFO] [1790244458.645864576] [px4ctrl]: 
+[px4ctrl_node-1] =================== PX4 状态信息 ===================
+[px4ctrl_node-1] 连接状态: 已连接
+[px4ctrl_node-1] 解锁状态: 已解锁
+[px4ctrl_node-1] 引导模式: 未启用
+[px4ctrl_node-1] 手动输入: 无
+[px4ctrl_node-1] 飞行模式: OFFBOARD
+[px4ctrl_node-1] 系统状态: 正常运行
+[px4ctrl_node-1] 当前模式: AUTO_LAND
+[px4ctrl_node-1] ================================================
+[px4ctrl_node-1] [INFO] [1790244459.109135819] [px4ctrl]: [px4ctrl] AUTO_LAND --> MANUAL_CTRL(L1)
+[px4ctrl_node-1] [WARN] [1790244459.268244008] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [WARN] [1790244459.849518951] [px4ctrl]: IMU frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [WARN] [1790244460.299656504] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [INFO] [1790244460.649579602] [px4ctrl]: 
+[px4ctrl_node-1] =================== PX4 状态信息 ===================
+[px4ctrl_node-1] 连接状态: 已连接
+[px4ctrl_node-1] 解锁状态: 未解锁
+[px4ctrl_node-1] 引导模式: 已启用
+[px4ctrl_node-1] 手动输入: 无
+[px4ctrl_node-1] 飞行模式: AUTO.LOITER
+[px4ctrl_node-1] 系统状态: 未初始化
+[px4ctrl_node-1] 当前模式: MANUAL_CTRL
+[px4ctrl_node-1] ================================================
+[px4ctrl_node-1] [WARN] [1790244461.399566116] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [WARN] [1790244462.399648066] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [INFO] [1790244462.649602444] [px4ctrl]: 
+[px4ctrl_node-1] =================== PX4 状态信息 ===================
+[px4ctrl_node-1] 连接状态: 已连接
+[px4ctrl_node-1] 解锁状态: 未解锁
+[px4ctrl_node-1] 引导模式: 已启用
+[px4ctrl_node-1] 手动输入: 无
+[px4ctrl_node-1] 飞行模式: AUTO.LOITER
+[px4ctrl_node-1] 系统状态: 未初始化
+[px4ctrl_node-1] 当前模式: MANUAL_CTRL
+[px4ctrl_node-1] ================================================
+[px4ctrl_node-1] [WARN] [1790244463.499636243] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [WARN] [1790244464.599657721] [px4ctrl]: ODOM frequency seems lower than 100Hz, which is too low!
+[px4ctrl_node-1] [INFO] [1790244464.649689360] [px4ctrl]: 
+[px4ctrl_node-1] =================== PX4 状态信息 ===================
+[px4ctrl_node-1] 连接状态: 已连接
+[px4ctrl_node-1] 解锁状态: 未解锁
+[px4ctrl_node-1] 引导模式: 已启用
+[px4ctrl_node-1] 手动输入: 无
+[px4ctrl_node-1] 飞行模式: AUTO.LOITER
+[px4ctrl_node-1] 系统状态: 未初始化
+[px4ctrl_node-1] 当前模式: MANUAL_CTRL
+[px4ctrl_node-1] ================================================

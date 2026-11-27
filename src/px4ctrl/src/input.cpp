@@ -179,6 +179,21 @@ void Odom_Data_t::feed(const nav_msgs::msg::Odometry::SharedPtr pMsg)
     last_clear_count_time = now;
   }
   one_min_count++;
+
+
+  // ---- 用位置微分得到反馈速度，保证它与 p 同源同坐标系 ----
+  if (odom_fb_init) {
+    const double dt_fb = (now - last_odom_t).seconds();
+    dt_fb_dbg = dt_fb;
+    if (dt_fb > 1e-3 && dt_fb < 0.2) {
+      const Eigen::Vector3d v_raw = (p - last_odom_p) / dt_fb;
+      const double a_lp = std::exp(-2.0 * M_PI * 2.0 * dt_fb);
+      v_fb = a_lp * v_fb + (1.0 - a_lp) * v_raw;
+    }
+  }
+  last_odom_t = now;      // 无条件推进，一次断流不会再把它永久锁死
+  last_odom_p = p;
+  odom_fb_init = true;
 }
 
 //构造函数3-----------------------------------------------------------
