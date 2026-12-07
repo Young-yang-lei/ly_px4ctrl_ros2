@@ -18,7 +18,7 @@
         roll: false      # 横滚通道反向
         pitch: false     # 俯仰通道反向
         yaw: false       # 偏航通道反向
-        throttle: false  # 油门通道反向
+        throttle: true  # 油门通道反向
 
     # 自动起降配置
     auto_takeoff_land:

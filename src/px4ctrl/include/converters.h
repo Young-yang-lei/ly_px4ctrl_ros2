@@ -20,8 +20,8 @@ namespace uav_utils {
     p(1) = msg->pose.pose.position.y;
     p(2) = msg->pose.pose.position.z;
 
-    v(0) = msg->twist.twist.linear.x;
-    v(1) = msg->twist.twist.linear.y;
+    v(0) = -msg->twist.twist.linear.y;
+    v(1) = msg->twist.twist.linear.x;
     v(2) = msg->twist.twist.linear.z;
 
     q.w() = msg->pose.pose.orientation.w;

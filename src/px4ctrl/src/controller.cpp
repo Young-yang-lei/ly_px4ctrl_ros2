@@ -41,8 +41,8 @@ LinearControl::calculateControl(
   Kp << param_.gain.Kp0, param_.gain.Kp1, param_.gain.Kp2;
   Kv << param_.gain.Kv0, param_.gain.Kv1, param_.gain.Kv2;
   // 计算期望加速度：前馈项 + 速度反馈 + 位置反馈
-  //des_acc = des.a + Kv.asDiagonal() * (des.v - odom.v) + Kp.asDiagonal() * (des.p - odom.p);
-  des_acc = des.a + Kv.asDiagonal() * (des.v - odom.v_fb) + Kp.asDiagonal() * (des.p - odom.p);
+  des_acc = des.a + Kv.asDiagonal() * (des.v - odom.v) + Kp.asDiagonal() * (des.p - odom.p);
+  //des_acc = des.a + Kv.asDiagonal() * (des.v - odom.v_fb) + Kp.asDiagonal() * (des.p - odom.p);
   des_acc += Eigen::Vector3d(0, 0, param_.gra);  // 补偿重力
 
   // 计算期望推力
@@ -82,9 +82,9 @@ LinearControl::calculateControl(
   debug_msg_.des_thr = u.thrust;
   debug_msg_.hover_percentage = odom.dt_fb_dbg;
 
-  debug_msg_.fb_a_x = odom.v_fb(0);   // controller.cpp，debug 段
-  debug_msg_.fb_a_y = odom.v_fb(1);
-  debug_msg_.fb_a_z = odom.v_fb(2);
+  debug_msg_.fb_a_x = odom.v(0);   // controller.cpp，debug 段
+  debug_msg_.fb_a_y = odom.v(1);
+  debug_msg_.fb_a_z = odom.v(2);
   // 存储推力数据用于推力-加速度映射估计
   timed_thrust_.push(std::pair<rclcpp::Time, double>(node_->now(), u.thrust));
   while (timed_thrust_.size() > 100) {

@@ -8,3 +8,25 @@ __pycache__/
 #.~
 
 .vscode/
+
+# ROS bag recordings (including their metadata directories)
+ros2bag*/
+rosbag2*/
+*.bag
+*.bag.*
+*.db3
+*.db3-*
+*.mcap
+*.mcap.*
+
+# Flight and runtime logs
+*.ulg
+*.ulg.*
+*.px4log
+*.log
+logs/
+flight_logs/
+成功的日志*.txt
+
+# macOS metadata
+.DS_Store
